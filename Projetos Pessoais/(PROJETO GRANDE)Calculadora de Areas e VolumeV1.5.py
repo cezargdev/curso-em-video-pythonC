@@ -82,7 +82,7 @@ elif n1 == 7:
                        '[1] Para Bloco Retangular \n'
                        '[2] Para Cubo \n'
                        '[3] Para Prisma Triangular: \n'))
-        if n3 == 1:
+             if n3 == 1:
             a = float(input('Digite um valor a face A: '))
             b = float(input('Digite um valor a face B: '))
             c = float(input('Digite um valor a face C: '))
