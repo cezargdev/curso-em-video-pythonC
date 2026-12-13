@@ -5,9 +5,7 @@
 # htri = Altura Triangular,hpri = altura do prisma,at = area total,atc = area total cubo
 # att = area total triangulo,ab = area base,al = area lateral
 print('==========CALCULADORA DE AREA E VOLUME==========')
-print('Versão 1.5/Mensagem de Cezar gabriel:Seja lá quem esta vendo este progama imenso \n'
-      'Muito Obrigado por usar-lo,De Verdade,este é meu primeiro progama extenso com 138 linhas \n'
-      'deu muito trabalho pra fazer,e eu agradeço de verdade,obrigado por ler.')
+print('Versão 1.5')
 n1 = int(input('Escolha qual é o poligino \n'
          'que você quer descobrir a area \n'
          '[1] Para Retângulo \n'
@@ -137,5 +135,5 @@ elif n1 == 7:
 else:
     print('ERRO,NÃO FOI POSSIVEL REALIZAR. \n'
           'CDE:00000897643XXX')
-o = input('Progama terminado com sucesso!Obrigado por utilizar-lo. \n'
+o = input('Progama terminado \n'
           'pressione enter para sair.')
