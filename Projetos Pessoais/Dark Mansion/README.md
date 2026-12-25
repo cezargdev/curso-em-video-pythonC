@@ -16,8 +16,24 @@ O que falta Fazer:
 - Sistema De Combate/Turno
 - Recompensas em Dinheiro e XP
 - Mais Salas e Corredores
-- sistema De Inventario
-- Sistema De Equipar/Desequipar
+- Completar Sistema De Inventario
+- Completar Sistema DE Equipar/Desequipar
+- Revisar a str passada da Agua mineral para realmente dar vida e sair do inventario
+- 
 
 # Issues
-Bug: Ao tentar equipar o mesmo item 2 vezes,ele diz que equipa,mais não conta e nem adiciona no inventario.
+Bugs Anteriores Resolvidos
+Nenhum Bug descoberto até agora
+
+# Changelog
+Corrigida contagem e escolha de itens duplicados (No quarto),Incluindo a Opção de Pegar Tudo
+
+Ajustada a Indentação de Blocos if/else e padronizada grafia dos nomes itens
+
+Adicionada Menu de Inventario em Loop  até o Jogador decidir sair com validação de posse de item 
+
+Adicionada Adicionada inspeção inicial para os itens 'Cabo de Vassoura' e 'Agua Mineral',Com contador até quebrar
+
+Adicionado Sistema de Equipar/Desequipar Armas e primeiros passos do item 'Agua Mineral'
+
+Definido Atributos Iniciais do Primeiro Inimigo
