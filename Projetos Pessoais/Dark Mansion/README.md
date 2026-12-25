@@ -10,8 +10,7 @@ Versão Atual: 0.1.22
 
 Como rodar:Baixe o arquivo e rode em qualquer Editor de Codigo
 
-O que Funciona: Pegar Itens,Sair da primeira sala e múltipla escolha.
-
+O que Funciona: Pegar Itens,Sair da primeira sala,múltipla escolha,equipar/desequipar itens,inspecionar itens e usar itens.
 O que falta Fazer:
 - Sistema De Combate/Turno
 - Recompensas em Dinheiro e XP
