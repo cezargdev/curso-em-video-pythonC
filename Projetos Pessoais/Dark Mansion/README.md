@@ -31,7 +31,7 @@ Ajustada a Indentação de Blocos if/else e padronizada grafia dos nomes itens
 
 Adicionada Menu de Inventario em Loop  até o Jogador decidir sair com validação de posse de item 
 
-Adicionada Adicionada inspeção inicial para os itens 'Cabo de Vassoura' e 'Agua Mineral',Com contador até quebrar
+Adicionada Inspeção inicial para os itens 'Cabo de Vassoura' e 'Agua Mineral',Com contador até quebrar
 
 Adicionado Sistema de Equipar/Desequipar Armas e primeiros passos do item 'Agua Mineral'
 
