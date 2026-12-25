@@ -18,8 +18,7 @@ O que falta Fazer:
 - Mais Salas e Corredores
 - Completar Sistema De Inventario
 - Completar Sistema DE Equipar/Desequipar
-- Revisar a str passada da Agua mineral para realmente dar vida e sair do inventario
-- 
+- Revisar a str passada da Agua mineral para realmente dar vida e sair do inventario 
 
 # Issues
 Bugs Anteriores Resolvidos
