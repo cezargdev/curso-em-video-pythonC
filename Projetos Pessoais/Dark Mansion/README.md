@@ -6,7 +6,7 @@
 Um jogo de texto no terminal,Você Acorda numa casa velha e acabada e Tem que tentar escapar dessa casa,
 Inspirado em jogos de turno,O jogo ainda esta em desenvolvimento então não tem quase nada pronto
 
-Versão Atual: 0.1.11
+Versão Atual: 0.1.22
 
 Como rodar:Baixe o arquivo e rode em qualquer Editor de Codigo
 
